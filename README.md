@@ -50,6 +50,7 @@
 ---
 
 ## ⚙️ 技术 SEO 工具
+- [SEO Audit Tool](https://seo.textools.site) - Free online SEO audit tool that checks 16+ on-page SEO factors — meta tags, headings, images, alt text, schema, performance, social tags, and more. Generates PDF reports. No signup required for basic scans.
 
 确保网站结构、抓取和索引无障碍：
 
